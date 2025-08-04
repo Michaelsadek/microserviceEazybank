@@ -3,6 +3,7 @@
   <component name="VcsDirectoryMappings">
     <mapping directory="$PROJECT_DIR$" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/accounts" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/desktop-tutorial" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/section 4/accounts" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/section10/accounts" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/section11/accounts" vcs="Git" />
