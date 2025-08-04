@@ -1,0 +1,16 @@
+spring:
+  config:
+    activate:
+      on-profile: "prod"
+
+build:
+  version: "1.0"
+
+cards:
+  message: "Welcome to EazyBank cards related prod APIs"
+  contactDetails:
+    name: "MR - Product Owner"
+    email: "MR@eazybank.com"
+  onCallSupport:
+    - (618) 432-9423
+    - (326) 463-2043

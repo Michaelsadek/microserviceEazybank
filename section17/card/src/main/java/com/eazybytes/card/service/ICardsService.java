@@ -1,0 +1,34 @@
+package com.eazybytes.card.service;
+
+import com.eazybytes.card.dto.CardsDto;
+import com.eazybytes.card.entity.Cards;
+
+public interface ICardsService {
+
+    /**
+     *
+     * @param mobileNumber - Mobile Number of the Customer
+     */
+    void createCard(String mobileNumber);
+
+    /**
+     *
+     * @param mobileNumber - Input mobile Number
+     * @return Card Details based on a given mobileNumber
+     */
+    CardsDto fetchCard(String mobileNumber);
+
+    /**
+     *
+     * @param cardsDto - CardsDto object
+     * @return boolean indicating if the update of card details is successful of not
+     */
+    boolean updateCard(CardsDto cardsDto);
+
+    /**
+     *
+     * @param mobileNumber - Input mobile Number
+     * @return boolean indicating if the delete of card details is successful or not
+     */
+    boolean deleteCard(String mobileNumber);
+}

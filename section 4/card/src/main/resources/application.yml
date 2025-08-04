@@ -1,0 +1,16 @@
+server:
+  port: 9000
+  spring:
+    datasource:
+      url:jdbc: sqlserver://localhost:1433;databaseName=testdb
+      driverClassName: com.microsoft.sqlsqerver.jdbc.SQLServerDriver
+      username: sa
+      password: 1234
+      h2:
+        consol:
+          enable: true
+      jpa:
+        database-platform: org.hibernate.dialect.H2Dailect
+        hibernate:
+          ddl-auto: update
+          show-sql: true

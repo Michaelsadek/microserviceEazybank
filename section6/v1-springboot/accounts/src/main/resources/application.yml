@@ -1,0 +1,36 @@
+server:
+  port: 8080
+spring:
+  datasource:
+    url: jdbc:h2:mem:testdb
+    driver-class-name: org.h2.Driver
+    username: sa
+    password: 1234
+h2:
+  console:
+    enabled: true
+jpa:
+  database-platform: org.hibernate.dialect.H2Dialect
+  hibernate:
+    ddl-auto: update
+  show-sql: true
+config:
+  import:
+    - "application_qa.yml"
+    - "application_prod.yml"
+profile:
+  active:
+    - "qa"
+
+
+build:
+  version: "3.0"
+
+accounts:
+  message: "welcome to eazybank account relate local APIs"
+  contectDetails:
+    name: "john doe - developer"
+    email: "john@eazybank.com"
+  onCallSupport:
+    -(555)555-1234
+    -(555)523-1345

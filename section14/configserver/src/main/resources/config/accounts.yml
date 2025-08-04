@@ -1,0 +1,11 @@
+build:
+  version: "3.0"
+
+accounts:
+  message: "welcome to eazybank account relate local APIs"
+  contectDetails:
+    name: "john doe - developer"
+    email: "john@eazybank.com"
+  onCallSupport:
+    -(555)555-1234
+    -(555)523-1345

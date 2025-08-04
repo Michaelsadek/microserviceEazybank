@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/accounts" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/section 4/accounts" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/section10/accounts" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/section11/accounts" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/section12/accounts" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/section13/accounts" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/section14/accounts" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/section17/accounts" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/section20/accounts" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/section6/v1-springboot/accounts" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/section6/v2-spring-cloud-config/accounts" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/section7/accounts" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/section8/accounts" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/section9/accounts" vcs="Git" />
+  </component>
+</project>
